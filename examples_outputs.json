@@ -1,0 +1,67 @@
+[
+ {
+  "emotion_5": {
+   "angry": 0.0,
+   "fear": 0.0,
+   "joy": 1.0,
+   "neutral": 0.0,
+   "sad": 0.0
+  },
+  "valence": 0.8,
+  "arousal": 0.65,
+  "confidence": 1.0,
+  "top_emotion": "joy"
+ },
+ {
+  "emotion_5": {
+   "angry": 0.1769,
+   "fear": 0.0541,
+   "joy": 0.0252,
+   "neutral": 0.0054,
+   "sad": 0.7385
+  },
+  "valence": -0.6381,
+  "arousal": -0.0231,
+  "confidence": 0.7385,
+  "top_emotion": "sad"
+ },
+ {
+  "emotion_5": {
+   "angry": 0.0,
+   "fear": 1.0,
+   "joy": 0.0,
+   "neutral": 0.0,
+   "sad": 0.0
+  },
+  "valence": -0.65,
+  "arousal": 0.75,
+  "confidence": 1.0,
+  "top_emotion": "fear"
+ },
+ {
+  "emotion_5": {
+   "angry": 0.9999,
+   "fear": 0.0,
+   "joy": 0.0,
+   "neutral": 0.0,
+   "sad": 0.0001
+  },
+  "valence": -0.6,
+  "arousal": 0.7999,
+  "confidence": 0.9999,
+  "top_emotion": "angry"
+ },
+ {
+  "emotion_5": {
+   "angry": 0.1172,
+   "fear": 0.7728,
+   "joy": 0.0226,
+   "neutral": 0.0122,
+   "sad": 0.0753
+  },
+  "valence": -0.6072,
+  "arousal": 0.6654,
+  "confidence": 0.7728,
+  "top_emotion": "fear"
+ }
+]

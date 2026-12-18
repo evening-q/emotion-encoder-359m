@@ -1,0 +1,7 @@
+# 359M Emotion Encoder / Probe v0.1 — minimal inference dependencies
+# Tested on Windows 11, Python 3.12.14:
+#   torch 2.11.0+cu128 (CUDA), tokenizers 0.23.3, numpy 2.5.5
+# CPU inference works too (tested).
+torch>=2.2
+tokenizers>=0.15
+numpy>=1.24

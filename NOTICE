@@ -1,0 +1,18 @@
+359M Emotion Encoder / Probe v0.1 (Research Preview)
+Copyright (c) 2026 the emo160 project (情 · emo160)
+
+This package's own source code, model-definition code, inference script and
+documentation are licensed under the Apache License, Version 2.0 (see LICENSE).
+That license does NOT apply to the model weights or data-derived files listed in
+LICENSE-WEIGHTS.md. Those files are publicly provided under the project's
+non-commercial research licence (see LICENSE-WEIGHTS.md); commercial use is not
+permitted without prior written permission. Contact: 3176721439@qq.com.
+
+The package does not include the raw texts of the third-party datasets used for
+training or evaluation. Dataset names and aggregate evaluation results are
+reported for transparency; see THIRD_PARTY_DATA_NOTICE.md for provenance,
+licence evidence and the rights that remain unverified. The project does not
+claim that third-party rights have been cleared.
+
+The historical file names "organ_infer.py", "organ_v1.pt" and project alias
+"Emotion Organ" do not imply a validated emotion organ or host-control capability.
